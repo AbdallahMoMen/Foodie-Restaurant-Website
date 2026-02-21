@@ -1,0 +1,527 @@
+<!doctype html>
+<html>
+  <head>
+    <title>Foodie Restaurant</title>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width; initial-scale=1.0" />
+    <!-- Font Awesome Stylesheet -->
+    <link rel="stylesheet" href="./css/all.min.css" />
+    <!-- Swiper Stylesheet -->
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css"
+    />
+    <!-- Main Stylesheet -->
+    <link rel="stylesheet" href="./css/style.css" />
+    <!-- Font Awesome Script -->
+    <script src="./js/all.min.js" defer></script>
+    <!-- Swiper Script -->
+    <script
+      src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"
+      defer
+    ></script>
+    <!-- Tailwind CSS Library -->
+    <script
+      src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"
+      defer
+    ></script>
+    <!-- Main Script -->
+    <script src="./js/script.js" defer></script>
+
+    <style type="text/tailwindcss">
+      @theme {
+        --color-main: #0000;
+        --color-light-bg: #f3f4f6;
+        --color-dark-bg: #030712;
+      }
+
+      @custom-variant dark (&:where(.dark , .dark *));
+    </style>
+  </head>
+  <body>
+    <!-- Start Of Header MarkUp -->
+    <header>
+      <div class="container">
+        <div class="logo">
+          <img src="./assets/img/food-logo.png" alt="Logo Is Missing" />
+          <a href="./index.html">foodie</a>
+        </div>
+        <nav>
+          <div class="dark-light-button">
+            <label class="switch">
+              <input id="input" type="checkbox" />
+              <div class="slider round">
+                <div class="sun-moon">
+                  <svg id="moon-dot-1" class="moon-dot" viewBox="0 0 100 100">
+                    <circle cx="50" cy="50" r="50"></circle>
+                  </svg>
+                  <svg id="moon-dot-2" class="moon-dot" viewBox="0 0 100 100">
+                    <circle cx="50" cy="50" r="50"></circle>
+                  </svg>
+                  <svg id="moon-dot-3" class="moon-dot" viewBox="0 0 100 100">
+                    <circle cx="50" cy="50" r="50"></circle>
+                  </svg>
+                  <svg id="light-ray-1" class="light-ray" viewBox="0 0 100 100">
+                    <circle cx="50" cy="50" r="50"></circle>
+                  </svg>
+                  <svg id="light-ray-2" class="light-ray" viewBox="0 0 100 100">
+                    <circle cx="50" cy="50" r="50"></circle>
+                  </svg>
+                  <svg id="light-ray-3" class="light-ray" viewBox="0 0 100 100">
+                    <circle cx="50" cy="50" r="50"></circle>
+                  </svg>
+
+                  <svg id="cloud-1" class="cloud-dark" viewBox="0 0 100 100">
+                    <circle cx="50" cy="50" r="50"></circle>
+                  </svg>
+                  <svg id="cloud-2" class="cloud-dark" viewBox="0 0 100 100">
+                    <circle cx="50" cy="50" r="50"></circle>
+                  </svg>
+                  <svg id="cloud-3" class="cloud-dark" viewBox="0 0 100 100">
+                    <circle cx="50" cy="50" r="50"></circle>
+                  </svg>
+                  <svg id="cloud-4" class="cloud-light" viewBox="0 0 100 100">
+                    <circle cx="50" cy="50" r="50"></circle>
+                  </svg>
+                  <svg id="cloud-5" class="cloud-light" viewBox="0 0 100 100">
+                    <circle cx="50" cy="50" r="50"></circle>
+                  </svg>
+                  <svg id="cloud-6" class="cloud-light" viewBox="0 0 100 100">
+                    <circle cx="50" cy="50" r="50"></circle>
+                  </svg>
+                </div>
+                <div class="stars">
+                  <svg id="star-1" class="star" viewBox="0 0 20 20">
+                    <path
+                      d="M 0 10 C 10 10,10 10 ,0 10 C 10 10 , 10 10 , 10 20 C 10 10 , 10 10 , 20 10 C 10 10 , 10 10 , 10 0 C 10 10,10 10 ,0 10 Z"
+                    ></path>
+                  </svg>
+                  <svg id="star-2" class="star" viewBox="0 0 20 20">
+                    <path
+                      d="M 0 10 C 10 10,10 10 ,0 10 C 10 10 , 10 10 , 10 20 C 10 10 , 10 10 , 20 10 C 10 10 , 10 10 , 10 0 C 10 10,10 10 ,0 10 Z"
+                    ></path>
+                  </svg>
+                  <svg id="star-3" class="star" viewBox="0 0 20 20">
+                    <path
+                      d="M 0 10 C 10 10,10 10 ,0 10 C 10 10 , 10 10 , 10 20 C 10 10 , 10 10 , 20 10 C 10 10 , 10 10 , 10 0 C 10 10,10 10 ,0 10 Z"
+                    ></path>
+                  </svg>
+                  <svg id="star-4" class="star" viewBox="0 0 20 20">
+                    <path
+                      d="M 0 10 C 10 10,10 10 ,0 10 C 10 10 , 10 10 , 10 20 C 10 10 , 10 10 , 20 10 C 10 10 , 10 10 , 10 0 C 10 10,10 10 ,0 10 Z"
+                    ></path>
+                  </svg>
+                </div>
+              </div>
+            </label>
+          </div>
+          <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#contact">Contact</a></li>
+            <li>
+              <button>
+                <div class="shopping-cart-icon">
+                  <i class="fa-solid fa-shopping-cart"></i>
+                </div>
+                order
+              </button>
+            </li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+    <!-- End Of Header MarkUp -->
+
+    <!-- Start Of Main MarkUp -->
+    <main class="dark:bg-[#111827] dark:text-white">
+      <!-- Start Of Home Section MarkUp -->
+      <section id="home">
+        <div class="container">
+          <div class="home-content">
+            <div class="home-text">
+              <h1>welcome to the <span>foodie</span> zone</h1>
+              <p>
+                Lorem ipsum dolor sit amet consectetur adipisicing elit.
+                Voluptas sint ex quod quos neque reprehenderit nihil suscipit
+                iure vero deserunt.
+              </p>
+              <button>order now</button>
+            </div>
+            <div class="home-image">
+              <img
+                src="./assets/img/biryani2.png"
+                alt="Home Image Is Missing"
+              />
+            </div>
+          </div>
+        </div>
+        <div class="slides">
+          <img
+            src="./assets/img/biryani2.png"
+            alt="biryani2 Image Is Missing"
+          />
+          <img
+            src="./assets/img/biryani3.png"
+            alt="biryani3 Image Is Missing"
+          />
+          <img
+            src="./assets/img/biryani5.png"
+            alt="biryani5 Image Is Missing"
+          />
+        </div>
+      </section>
+      <!-- End Of Home Section MarkUp -->
+
+      <!-- Start Of Services Section MarkUp -->
+      <section id="services">
+        <div class="section-header text-center">
+          <span>our services</span>
+          <h2>services</h2>
+          <p>
+            Lorem ipsum, dolor sit amet consectetur adipisicing elit. Vero
+            nesciunt explicabo a! Laborum delectus aliquam labore, earum rerum
+            quam! Nulla?
+          </p>
+        </div>
+        <div class="container">
+          <div class="plate-card">
+            <div class="plate-image">
+              <img
+                src="./assets/img/biryani2.png"
+                alt="Services Image Is Missing"
+              />
+            </div>
+            <div class="plate-info">
+              <h2 class="">biryani</h2>
+              <p>
+                Lorem ipsum dolor sit amet ipsum dolor sit ametipsum dolor sit
+                amet ipsum dolor sit amet.
+              </p>
+            </div>
+          </div>
+          <div class="plate-card">
+            <div class="plate-image">
+              <img
+                src="./assets/img/biryani2.png"
+                alt="Services Image Is Missing"
+              />
+            </div>
+            <div class="plate-info">
+              <h2 class="">chicken biryani</h2>
+              <p>
+                Lorem ipsum dolor sit amet ipsum dolor sit ametipsum dolor sit
+                amet ipsum dolor sit amet.
+              </p>
+            </div>
+          </div>
+          <div class="plate-card">
+            <div class="plate-image">
+              <img
+                src="./assets/img/biryani2.png"
+                alt="Services Image Is Missing"
+              />
+            </div>
+            <div class="plate-info">
+              <h2 class="">beef biryani</h2>
+              <p>
+                Lorem ipsum dolor sit amet ipsum dolor sit ametipsum dolor sit
+                amet ipsum dolor sit amet.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- End Of Services Section MarkUp -->
+
+      <!-- Start Of details Section MarkUp -->
+      <section id="details">
+        <div class="container">
+          <div class="plate-img">
+            <img
+              src="./assets/img/biryani5.png"
+              alt="biryani5 Image Is Missing"
+            />
+          </div>
+          <div class="details-content">
+            <h2 class="">chickenbiryani</h2>
+            <p>
+              Lorem ipsum, dolor sit amet consectetur adipisicing elit. Eaque
+              reiciendis inventore iste ratione ex alias quis magni at optio
+            </p>
+            <p>
+              Lorem ipsum dolor sit amet consectetur adipisicing elit. Beatae ab
+              sed, exercitationem minima aliquid eligendi distinctio? Fugit
+              repudiandae numquam hic quo recusandae. Excepturi totam ad nam
+              velit quasi quidem aspernatur.
+            </p>
+            <div class="icon-container">
+              <div class="icon">
+                <i class="fa-solid fa-lock"></i>
+              </div>
+              <div class="icon">
+                <i class="fa-solid fa-burger"></i>
+              </div>
+              <div class="icon">
+                <i class="fa-solid fa-truck-fast"></i>
+              </div>
+            </div>
+            <button>order now</button>
+          </div>
+        </div>
+      </section>
+      <!-- End Of details Section MarkUp -->
+
+      <!-- Start Of Availability Section MarkUp -->
+      <section id="availability">
+        <div class="container">
+          <div class="availability-content">
+            <h2 class="">foodie is available for android and IOS</h2>
+            <div class="stores">
+              <img
+                src="./assets/img/play_store.png"
+                alt="play store Image Is Missing"
+              />
+              <img
+                src="./assets/img/app_store.png"
+                alt="app store Image Is Missing"
+              />
+            </div>
+          </div>
+          <div class="availabilty-img">
+            <img
+              src="./assets/img/mobile_bike.gif"
+              alt="mobile bike Image Is Missing"
+            />
+          </div>
+        </div>
+      </section>
+      <!-- End Of Availability Section MarkUp -->
+
+      <!-- Start Of Testimonial Section MarkUp -->
+      <section id="testimonial">
+        <div class="section-header text-center">
+          <span>testimonial</span>
+          <h2>testimonial</h2>
+          <p>
+            Lorem ipsum, dolor sit amet consectetur adipisicing elit. Vero
+            nesciunt explicabo a! Laborum delectus aliquam labore, earum rerum
+            quam! Nulla?
+          </p>
+        </div>
+        <div class="container">
+          <div class="swiper">
+            <div class="swiper-wrapper">
+              <div class="swiper-slide">
+                <div class="test-img">
+                  <img
+                    src="./assets/img/avatar1.jpg"
+                    alt="avatar1 Image Is Missing"
+                  />
+                </div>
+                <div class="test-content">
+                  <h2 class="">john doe</h2>
+                  <p>
+                    Lorem ipsum dolor sit amet consectetur adipisicing elit.
+                    Eaque reiciendis inventore iste ratione ex alias quis magni
+                    at optio
+                  </p>
+                  <h3 class="customer-name">samuel</h3>
+                  <div class="rating">
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star-half-stroke"></i>
+                  </div>
+                </div>
+                <div class="quote-icon">
+                  <i class="fa-solid fa-quote-right"></i>
+                </div>
+              </div>
+              <div class="swiper-slide">
+                <div class="testimonial-img">
+                  <img
+                    src="./assets/img/avatar2.jpg"
+                    alt="avatar2 Image Is Missing"
+                  />
+                </div>
+                <div class="testimonial-content">
+                  <h2 class="">john doe</h2>
+                  <p>
+                    Lorem ipsum dolor sit amet consectetur adipisicing elit.
+                    Eaque reiciendis inventore iste ratione ex alias quis magni
+                    at optio
+                  </p>
+                  <h3 class="customer-name">samuel</h3>
+                  <div class="rating">
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-regular fa-star"></i>
+                  </div>
+                </div>
+              </div>
+              <div class="swiper-slide">
+                <div class="testimonial-img">
+                  <img
+                    src="./assets/img/avatar3.jpg"
+                    alt="avatar3 Image Is Missing"
+                  />
+                </div>
+                <div class="testimonial-content">
+                  <h2 class="">smith</h2>
+                  <p>
+                    Lorem ipsum dolor sit amet consectetur adipisicing elit.
+                    Eaque reiciendis inventore iste ratione ex alias quis magni
+                    at optio
+                  </p>
+                  <h3 class="customer-name">samuel</h3>
+                  <div class="rating">
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star-half-stroke"></i>
+                    <i class="fa-regular fa-star"></i>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- End Of Testimonial Section MarkUp -->
+
+      <!-- Start Of Footer Markup -->
+      <footer class="py-12 bg-light-bg dark:bg-dark-bg">
+        <div
+          class="container mx-auto px-4 grid md:grid-cols-2 lg:grid-cols-4 gap-6"
+        >
+          <div class="logo">
+            <div class="flex items-center gap-2">
+              <a href="./index.html">
+                <img
+                  src="./assets/img/food-logo.png"
+                  alt="Logo Img Is Missing"
+                  class="size-8"
+                />
+              </a>
+              <a href="./index.html" class="text-3xl font-bold capitalize"
+                >foodie</a
+              >
+            </div>
+            <p class="py-3">
+              Lorem ipsum dolor sit amet consectetur adipisicing elit. Unde
+              facere ab hic accusamus omnis dolor voluptatibus illo, tempore eum
+              tenetur.
+            </p>
+          </div>
+          <div class="links capitalize">
+            <h3 class="font-semibold">important links</h3>
+            <ul class="py-3">
+              <li
+                class="mb-2 transition-all duration-300 ease-in-out hover:ms-1 hover:text-[#e39b22]"
+              >
+                <a
+                  href="#"
+                  class="transition-all duration-300 ease-in-out hover:text-[#e39b22] hover:ms-1"
+                  >home</a
+                >
+              </li>
+              <li class="mb-2">
+                <a
+                  href="#"
+                  class="transition-all duration-300 ease-in-out hover:text-[#e39b22] hover:ms-1"
+                  >about</a
+                >
+              </li>
+              <li class="mb-2">
+                <a
+                  href="#"
+                  class="transition-all duration-300 ease-in-out hover:text-[#e39b22] hover:ms-1"
+                  >contact</a
+                >
+              </li>
+              <li class="mb-2">
+                <a
+                  href="#"
+                  class="transition-all duration-300 ease-in-out hover:text-[#e39b22] hover:ms-1"
+                  >blog</a
+                >
+              </li>
+            </ul>
+          </div>
+          <div class="links capitalize">
+            <h3 class="font-semibold">links</h3>
+            <ul class="py-3">
+              <li class="mb-2">
+                <a
+                  href="#"
+                  class="transition-all duration-300 ease-in-out hover:text-[#e39b22] hover:ms-1"
+                  >home</a
+                >
+              </li>
+              <li class="mb-2">
+                <a
+                  href="#"
+                  class="transition-all duration-300 ease-in-out hover:text-[#e39b22] hover:ms-1"
+                  >about</a
+                >
+              </li>
+              <li class="mb-2">
+                <a
+                  href="#"
+                  class="transition-all duration-300 ease-in-out hover:text-[#e39b22] hover:ms-1"
+                  >contact</a
+                >
+              </li>
+              <li class="mb-2">
+                <a
+                  href="#"
+                  class="transition-all duration-300 ease-in-out hover:text-[#e39b22] hover:ms-1"
+                  >blog</a
+                >
+              </li>
+            </ul>
+          </div>
+          <div>
+            <div class="social text-3xl">
+              <i class="fa-brands fa-facebook"></i>
+              <i class="fa-brands fa-instagram"></i>
+              <i class="fa-brands fa-twitter"></i>
+              <i class="fa-brands fa-youtube"></i>
+            </div>
+            <div class="address my-5">
+              <i class="fa-solid fa-location-arrow me-2"></i>
+              Jujutsu Kaisen, Tokyo, Japan
+            </div>
+            <div class="phone my-5">
+              <i class="fa-solid fa-phone me-2"></i>
+              +91 1234567890
+            </div>
+            <div class="email my-5">
+              <i class="fa-solid fa-envelope me-2"></i>
+              jujutsukaisenschool@gmail.com
+            </div>
+          </div>
+        </div>
+      </footer>
+      <!-- End Of Footer Markup -->
+
+      <!-- Start Of Copyright Markup -->
+      <section class="copyright bg-light-bg dark:bg-dark-bg">
+        <div
+          class="container mx-auto px-4 py-4 border-t border-stone-300 dark:border-stone-700"
+        >
+          <p class="text-center capitalize">
+            &copy; copyright 2026 All rights || made with ❤️ by AbdallahMoMen
+          </p>
+        </div>
+      </section>
+
+      <!-- End Of Copyright Markup -->
+    </main>
+    <!-- End Of Main MarkUp -->
+  </body>
+</html>
