@@ -1,10 +1,38 @@
+/* Style ScrollBar */
+
+::-webkit-scrollbar {
+  width: 0.75rem;
+}
+
+::-webkit-scrollbar-track {
+  background-color: #030712;
+}
+
+::-webkit-scrollbar-thumb {
+  background-color: #ff9c01;
+  border-radius: 0.75rem;
+}
+
+/* Swiper Pagination */
+
+.swiper-pagination-bullet {
+  width: 0.75rem;
+  height: 0.75rem;
+  background-color: #bfbfbf;
+  opacity: 1;
+}
+
+.swiper-pagination-bullet-active {
+  background-color: #404040;
+}
+
 /* Dark/Light Mode Toggle */
 
 .switch {
   position: relative;
   display: inline-block;
   width: 60px;
-  height: 28px;
+  height: 20px;
 }
 
 .switch #input {
@@ -30,10 +58,10 @@
 .sun-moon {
   position: absolute;
   content: "";
-  height: 22px;
-  width: 22px;
+  height: 1rem;
+  width: 1rem;
   left: 6px;
-  bottom: 3px;
+  bottom: 2px;
   background-color: yellow;
   -webkit-transition: 0.4s;
   transition: 0.4s;
@@ -55,7 +83,7 @@
   -webkit-animation: rotate-center 0.6s ease-in-out both;
   animation: rotate-center 0.6s ease-in-out both;
 }
-nth .moon-dot {
+.moon-dot {
   opacity: 0;
   transition: 0.4s;
   fill: gray;
@@ -77,8 +105,8 @@ nth .moon-dot {
   left: 10px;
   top: 3px;
   position: absolute;
-  width: 6px;
-  height: 6px;
+  width: 4px;
+  height: 4px;
   z-index: 4;
 }
 
@@ -86,8 +114,8 @@ nth .moon-dot {
   left: 2px;
   top: 10px;
   position: absolute;
-  width: 10px;
-  height: 10px;
+  width: 6px;
+  height: 6px;
   z-index: 4;
 }
 
@@ -95,8 +123,8 @@ nth .moon-dot {
   left: 16px;
   top: 18px;
   position: absolute;
-  width: 3px;
-  height: 3px;
+  width: 1.5px;
+  height: 1.5px;
   z-index: 4;
 }
 

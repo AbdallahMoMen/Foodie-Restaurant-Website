@@ -1,7 +1,7 @@
-<h1 align="center">🛍️ Shopsy — E-Commerce Website</h1>
+<h1 align="center">🍛 Foodie — Restaurant Website</h1>
 
 <p align="center">
-  A modern, fully responsive fashion e-commerce website with smooth animations and a warm amber aesthetic.
+  A modern, fully responsive restaurant website with smooth animations and a warm amber aesthetic.
 </p>
 
 <p align="center">
@@ -12,7 +12,7 @@
 </p>
 
 <p align="center">
-  <a href="https://abdallahmomen.github.io/Shopsy-Ecommerce-Website/" target="_blank">
+  <a href="https://abdallahmomen.github.io/Foodie-Restaurant-Website/" target="_blank">
     <img src="https://img.shields.io/badge/🌐 Live Demo-Click Here-orange?style=for-the-badge" />
   </a>
 </p>
@@ -23,34 +23,33 @@
 
 **☀️ Light Mode**
 
-![App Screenshot](https://github.com/AbdallahMoMen/Shopsy-Ecommerce-Website/blob/main/light-preview.png)
+![App Screenshot](https://github.com/AbdallahMoMen/Foodie-Restaurant-Website/blob/main/light-preview.png)
 
 **🌙 Dark Mode**
 
-![App Screenshot](https://github.com/AbdallahMoMen/Shopsy-Ecommerce-Website/blob/main/dark-preview.png)
+![App Screenshot](https://github.com/AbdallahMoMen/Foodie-Restaurant-Website/blob/main/dark-preview.png)
 
 ---
 
 ## 📖 About
 
-**Shopsy** is a modern, fully responsive fashion e-commerce website featuring a full-screen hero slider with live sale offers, categorized product sections (Top Selling, New Arrivals, Kids Wear, Men's Wear, Women's Wear, and Electronics), a seasonal Winter Sale highlight, a newsletter subscription section, and customer testimonials — all built with a warm amber color palette and fluid responsive layouts.
+**Foodie** is a modern, fully responsive restaurant website featuring an animated hero section with a spinning dish showcase, a curated food services section, a detailed dish highlight, an Android & iOS app availability section, and a customer testimonials slider — all built with a warm amber color palette and fluid responsive layouts.
 
 ---
 
 ## ✨ Features
 
-| Feature                 | Description                                                      |
-| ----------------------- | ---------------------------------------------------------------- |
-| 🎠 Hero Slider          | Auto-playing full-screen slider with sale offers using Swiper.js |
-| 🌙 Dark / Light Mode    | Animated sun/moon toggle for full dark mode support              |
-| 🔍 Expanding Search Bar | Search input that smoothly expands on focus                      |
-| 🛒 Order Popup Form     | Animated overlay form triggered by any "Order Now" button        |
-| 🎞️ Scroll Animations    | Entrance animations on every section via ScrollReveal.js         |
-| 📦 Product Sections     | Top Selling, New Arrivals, and category-based product grids      |
-| ❄️ Winter Sale Section  | Promotional section with perks list and imagery                  |
-| 📬 Newsletter Signup    | Email subscription form with a styled background                 |
-| 💬 Testimonials         | Customer review cards with quote icons                           |
-| 📱 Fully Responsive     | Seamless experience across all screen sizes                      |
+| Feature               | Description                                                        |
+| --------------------- | ------------------------------------------------------------------ |
+| �️ Hero Section        | Full-screen landing with a spinning dish and food thumbnail slides |
+| 🌙 Dark / Light Mode  | Animated sun/moon toggle for a full dark mode experience           |
+| �️ Services Cards      | Hoverable dish cards (Biryani, Chicken Biryani, Beef Biryani)      |
+| 🔍 Dish Details       | Highlighted dish section with description and feature icons        |
+| 📱 App Availability   | Android & iOS download section with animated GIF illustration      |
+| 🎞️ Scroll Animations  | Entrance animations on every section via ScrollReveal.js           |
+| � Testimonials Slider | Auto-playing customer review cards powered by Swiper.js            |
+| � Footer              | Social links, navigation links, and contact info                   |
+| 📱 Fully Responsive   | Seamless experience across all screen sizes                        |
 
 ---
 
@@ -58,16 +57,33 @@
 
 - **HTML5** — Semantic page structure
 - **Tailwind CSS v4** — Utility-first styling with custom theme colors
-- **Vanilla JavaScript** — All interactivity and logic
-- **Swiper.js** — Hero section image slider
+- **Vanilla JavaScript** — Dark mode toggle and interactivity
+- **Swiper.js** — Auto-playing testimonials slider
 - **ScrollReveal.js** — Scroll-based entrance animations
 - **Font Awesome** — Icons throughout the UI
 
 ---
 
-## 🚀 Live Demo
+## � Project Structure
 
-🔗 [https://abdallahmomen.github.io/Shopsy-Ecommerce-Website/](https://abdallahmomen.github.io/Shopsy-Ecommerce-Website/)
+```
+Foodie Restaurant Website/
+├── index.html          # Main HTML page
+├── css/
+│   ├── style.css       # Custom styles
+│   └── all.min.css     # Font Awesome styles
+├── js/
+│   ├── script.js       # Dark mode, Swiper & ScrollReveal logic
+│   └── all.min.js      # Font Awesome scripts
+└── assets/
+    └── img/            # Images, avatars, logos & GIFs
+```
+
+---
+
+## �🚀 Live Demo
+
+🔗 [https://abdallahmomen.github.io/Foodie-Restaurant-Website/](https://abdallahmomen.github.io/Foodie-Restaurant-Website/)
 
 ---
 

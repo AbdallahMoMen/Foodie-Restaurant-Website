@@ -3,7 +3,7 @@
   <head>
     <title>Foodie Restaurant</title>
     <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width; initial-scale=1.0" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <!-- Font Awesome Stylesheet -->
     <link rel="stylesheet" href="./css/all.min.css" />
     <!-- Swiper Stylesheet -->
@@ -15,6 +15,8 @@
     <link rel="stylesheet" href="./css/style.css" />
     <!-- Font Awesome Script -->
     <script src="./js/all.min.js" defer></script>
+    <!-- ScrollReveal Script -->
+    <script src="https://unpkg.com/scrollreveal" defer></script>
     <!-- Swiper Script -->
     <script
       src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"
@@ -30,101 +32,189 @@
 
     <style type="text/tailwindcss">
       @theme {
-        --color-main: #0000;
-        --color-light-bg: #f3f4f6;
-        --color-dark-bg: #030712;
+        --color-primary: #ffc001;
+        --color-secondary: #ff9c01;
+        --color-primary-light: #f3f4f6;
+        --color-primary-dark: #111827;
+        --color-secondary-dark: #030712;
+        --color-sub-dark: #1f2937;
+
+        --animate-spin: spin 15s linear infinite;
       }
 
       @custom-variant dark (&:where(.dark , .dark *));
     </style>
   </head>
-  <body>
+  <body
+    class="transition-all duration-300 dark:bg-primary-dark dark:text-white selection:bg-secondary-dark selection:text-primary overflow-x-hidden"
+  >
     <!-- Start Of Header MarkUp -->
-    <header>
-      <div class="container">
-        <div class="logo">
-          <img src="./assets/img/food-logo.png" alt="Logo Is Missing" />
-          <a href="./index.html">foodie</a>
+    <header
+      class="sticky top-0 z-50 bg-white dark:bg-primary-dark shadow-md/10 dark:shadow-md/30 dark:shadow-white"
+    >
+      <div
+        class="container mx-auto px-5 py-2 h-16 flex justify-between items-center"
+      >
+        <div class="logo mx-auto md:mx-0">
+          <a
+            href="./index.html"
+            class="capitalize text-3xl font-bold flex items-center gap-2"
+          >
+            <img
+              src="./assets/img/food-logo.png"
+              alt="Logo Is Missing"
+              class="size-8"
+            />
+            foodie
+          </a>
         </div>
-        <nav>
-          <div class="dark-light-button">
-            <label class="switch">
-              <input id="input" type="checkbox" />
-              <div class="slider round">
-                <div class="sun-moon">
-                  <svg id="moon-dot-1" class="moon-dot" viewBox="0 0 100 100">
-                    <circle cx="50" cy="50" r="50"></circle>
-                  </svg>
-                  <svg id="moon-dot-2" class="moon-dot" viewBox="0 0 100 100">
-                    <circle cx="50" cy="50" r="50"></circle>
-                  </svg>
-                  <svg id="moon-dot-3" class="moon-dot" viewBox="0 0 100 100">
-                    <circle cx="50" cy="50" r="50"></circle>
-                  </svg>
-                  <svg id="light-ray-1" class="light-ray" viewBox="0 0 100 100">
-                    <circle cx="50" cy="50" r="50"></circle>
-                  </svg>
-                  <svg id="light-ray-2" class="light-ray" viewBox="0 0 100 100">
-                    <circle cx="50" cy="50" r="50"></circle>
-                  </svg>
-                  <svg id="light-ray-3" class="light-ray" viewBox="0 0 100 100">
-                    <circle cx="50" cy="50" r="50"></circle>
-                  </svg>
+        <nav
+          class="flex items-center justify-center md:justify-end gap-5 max-[768px]:bg-white max-[768px]:w-full max-[768px]:py-2 max-[768px]:fixed max-[768px]:top-16 max-[768px]:left-1/2 max-[768px]:-translate-x-1/2 max-[768px]:dark:bg-primary-dark max-[768px]:shadow-md/10 max-[768px]:dark:shadow-md/30 max-[768px]:dark:shadow-white"
+        >
+          <ul class="flex items-center gap-5">
+            <li
+              class="transition-color duration-300 hover:text-primary cursor-pointer"
+            >
+              <div class="dark-light-button">
+                <label class="switch">
+                  <input id="input" type="checkbox" />
+                  <div class="slider round">
+                    <div class="sun-moon">
+                      <svg
+                        id="moon-dot-1"
+                        class="moon-dot"
+                        viewBox="0 0 100 100"
+                      >
+                        <circle cx="50" cy="50" r="50"></circle>
+                      </svg>
+                      <svg
+                        id="moon-dot-2"
+                        class="moon-dot"
+                        viewBox="0 0 100 100"
+                      >
+                        <circle cx="50" cy="50" r="50"></circle>
+                      </svg>
+                      <svg
+                        id="moon-dot-3"
+                        class="moon-dot"
+                        viewBox="0 0 100 100"
+                      >
+                        <circle cx="50" cy="50" r="50"></circle>
+                      </svg>
+                      <svg
+                        id="light-ray-1"
+                        class="light-ray"
+                        viewBox="0 0 100 100"
+                      >
+                        <circle cx="50" cy="50" r="50"></circle>
+                      </svg>
+                      <svg
+                        id="light-ray-2"
+                        class="light-ray"
+                        viewBox="0 0 100 100"
+                      >
+                        <circle cx="50" cy="50" r="50"></circle>
+                      </svg>
+                      <svg
+                        id="light-ray-3"
+                        class="light-ray"
+                        viewBox="0 0 100 100"
+                      >
+                        <circle cx="50" cy="50" r="50"></circle>
+                      </svg>
 
-                  <svg id="cloud-1" class="cloud-dark" viewBox="0 0 100 100">
-                    <circle cx="50" cy="50" r="50"></circle>
-                  </svg>
-                  <svg id="cloud-2" class="cloud-dark" viewBox="0 0 100 100">
-                    <circle cx="50" cy="50" r="50"></circle>
-                  </svg>
-                  <svg id="cloud-3" class="cloud-dark" viewBox="0 0 100 100">
-                    <circle cx="50" cy="50" r="50"></circle>
-                  </svg>
-                  <svg id="cloud-4" class="cloud-light" viewBox="0 0 100 100">
-                    <circle cx="50" cy="50" r="50"></circle>
-                  </svg>
-                  <svg id="cloud-5" class="cloud-light" viewBox="0 0 100 100">
-                    <circle cx="50" cy="50" r="50"></circle>
-                  </svg>
-                  <svg id="cloud-6" class="cloud-light" viewBox="0 0 100 100">
-                    <circle cx="50" cy="50" r="50"></circle>
-                  </svg>
-                </div>
-                <div class="stars">
-                  <svg id="star-1" class="star" viewBox="0 0 20 20">
-                    <path
-                      d="M 0 10 C 10 10,10 10 ,0 10 C 10 10 , 10 10 , 10 20 C 10 10 , 10 10 , 20 10 C 10 10 , 10 10 , 10 0 C 10 10,10 10 ,0 10 Z"
-                    ></path>
-                  </svg>
-                  <svg id="star-2" class="star" viewBox="0 0 20 20">
-                    <path
-                      d="M 0 10 C 10 10,10 10 ,0 10 C 10 10 , 10 10 , 10 20 C 10 10 , 10 10 , 20 10 C 10 10 , 10 10 , 10 0 C 10 10,10 10 ,0 10 Z"
-                    ></path>
-                  </svg>
-                  <svg id="star-3" class="star" viewBox="0 0 20 20">
-                    <path
-                      d="M 0 10 C 10 10,10 10 ,0 10 C 10 10 , 10 10 , 10 20 C 10 10 , 10 10 , 20 10 C 10 10 , 10 10 , 10 0 C 10 10,10 10 ,0 10 Z"
-                    ></path>
-                  </svg>
-                  <svg id="star-4" class="star" viewBox="0 0 20 20">
-                    <path
-                      d="M 0 10 C 10 10,10 10 ,0 10 C 10 10 , 10 10 , 10 20 C 10 10 , 10 10 , 20 10 C 10 10 , 10 10 , 10 0 C 10 10,10 10 ,0 10 Z"
-                    ></path>
-                  </svg>
-                </div>
+                      <svg
+                        id="cloud-1"
+                        class="cloud-dark"
+                        viewBox="0 0 100 100"
+                      >
+                        <circle cx="50" cy="50" r="50"></circle>
+                      </svg>
+                      <svg
+                        id="cloud-2"
+                        class="cloud-dark"
+                        viewBox="0 0 100 100"
+                      >
+                        <circle cx="50" cy="50" r="50"></circle>
+                      </svg>
+                      <svg
+                        id="cloud-3"
+                        class="cloud-dark"
+                        viewBox="0 0 100 100"
+                      >
+                        <circle cx="50" cy="50" r="50"></circle>
+                      </svg>
+                      <svg
+                        id="cloud-4"
+                        class="cloud-light"
+                        viewBox="0 0 100 100"
+                      >
+                        <circle cx="50" cy="50" r="50"></circle>
+                      </svg>
+                      <svg
+                        id="cloud-5"
+                        class="cloud-light"
+                        viewBox="0 0 100 100"
+                      >
+                        <circle cx="50" cy="50" r="50"></circle>
+                      </svg>
+                      <svg
+                        id="cloud-6"
+                        class="cloud-light"
+                        viewBox="0 0 100 100"
+                      >
+                        <circle cx="50" cy="50" r="50"></circle>
+                      </svg>
+                    </div>
+                    <div class="stars">
+                      <svg id="star-1" class="star" viewBox="0 0 20 20">
+                        <path
+                          d="M 0 10 C 10 10,10 10 ,0 10 C 10 10 , 10 10 , 10 20 C 10 10 , 10 10 , 20 10 C 10 10 , 10 10 , 10 0 C 10 10,10 10 ,0 10 Z"
+                        ></path>
+                      </svg>
+                      <svg id="star-2" class="star" viewBox="0 0 20 20">
+                        <path
+                          d="M 0 10 C 10 10,10 10 ,0 10 C 10 10 , 10 10 , 10 20 C 10 10 , 10 10 , 20 10 C 10 10 , 10 10 , 10 0 C 10 10,10 10 ,0 10 Z"
+                        ></path>
+                      </svg>
+                      <svg id="star-3" class="star" viewBox="0 0 20 20">
+                        <path
+                          d="M 0 10 C 10 10,10 10 ,0 10 C 10 10 , 10 10 , 10 20 C 10 10 , 10 10 , 20 10 C 10 10 , 10 10 , 10 0 C 10 10,10 10 ,0 10 Z"
+                        ></path>
+                      </svg>
+                      <svg id="star-4" class="star" viewBox="0 0 20 20">
+                        <path
+                          d="M 0 10 C 10 10,10 10 ,0 10 C 10 10 , 10 10 , 10 20 C 10 10 , 10 10 , 20 10 C 10 10 , 10 10 , 10 0 C 10 10,10 10 ,0 10 Z"
+                        ></path>
+                      </svg>
+                    </div>
+                  </div>
+                </label>
               </div>
-            </label>
-          </div>
-          <ul>
-            <li><a href="#home">Home</a></li>
-            <li><a href="#about">About</a></li>
-            <li><a href="#contact">Contact</a></li>
+            </li>
+            <li
+              class="transition-color duration-300 hover:text-primary cursor-pointer"
+            >
+              <a href="#home">Home</a>
+            </li>
+            <li
+              class="transition-color duration-300 hover:text-primary cursor-pointer"
+            >
+              <a href="#about">About</a>
+            </li>
+            <li
+              class="transition-color duration-300 hover:text-primary cursor-pointer"
+            >
+              <a href="#contact">Contact</a>
+            </li>
             <li>
-              <button>
+              <button
+                class="flex items-center gap-3 py-1 px-2 bg-gradient-to-r from-primary to-secondary rounded-full text-white capitalize font-medium transition-all duration-300 hover:scale-110 cursor-pointer"
+              >
+                order
                 <div class="shopping-cart-icon">
                   <i class="fa-solid fa-shopping-cart"></i>
                 </div>
-                order
               </button>
             </li>
           </ul>
@@ -134,97 +224,136 @@
     <!-- End Of Header MarkUp -->
 
     <!-- Start Of Main MarkUp -->
-    <main class="dark:bg-[#111827] dark:text-white">
+    <main>
       <!-- Start Of Home Section MarkUp -->
-      <section id="home">
-        <div class="container">
-          <div class="home-content">
-            <div class="home-text">
-              <h1>welcome to the <span>foodie</span> zone</h1>
-              <p>
-                Lorem ipsum dolor sit amet consectetur adipisicing elit.
-                Voluptas sint ex quod quos neque reprehenderit nihil suscipit
-                iure vero deserunt.
-              </p>
-              <button>order now</button>
-            </div>
-            <div class="home-image">
+      <section
+        id="home"
+        class="min-h-[calc(100vh-4rem)] max-[768px]:mt-12 text-center md:text-start flex items-center bg-primary-light dark:bg-secondary-dark relative"
+      >
+        <div class="back-bg absolute top-0 left-0 w-full h-full">
+          <img
+            src="./assets/img/vector3.png"
+            alt="Back Image Is Missing"
+            class="w-full h-full object-cover"
+          />
+        </div>
+        <div class="px-5 md:px-10 lg:py-20 grid md:grid-cols-2 gap-5 relative">
+          <div class="home-image md:order-2 xl:flex xl:items-center">
+            <img
+              src="./assets/img/biryani5.png"
+              alt="Home Image Is Missing"
+              class="max-w-full h-auto animate-spin"
+            />
+            <div
+              class="slides w-fit mx-auto mt-14 bg-white/30 rounded-full backdrop-blur-none border-1 border-white/30 flex items-center gap-3 px-4 py-3 xl:flex-col"
+            >
               <img
                 src="./assets/img/biryani2.png"
-                alt="Home Image Is Missing"
+                alt="biryani2 Image Is Missing"
+                class="size-20 object-cover cursor-pointer hover:scale-110 transition-all duration-300"
+              />
+              <img
+                src="./assets/img/biryani3.png"
+                alt="biryani3 Image Is Missing"
+                class="size-20 object-cover cursor-pointer hover:scale-110 transition-all duration-300"
+              />
+              <img
+                src="./assets/img/biryani5.png"
+                alt="biryani5 Image Is Missing"
+                class="size-20 object-cover cursor-pointer hover:scale-110 transition-all duration-300"
               />
             </div>
           </div>
-        </div>
-        <div class="slides">
-          <img
-            src="./assets/img/biryani2.png"
-            alt="biryani2 Image Is Missing"
-          />
-          <img
-            src="./assets/img/biryani3.png"
-            alt="biryani3 Image Is Missing"
-          />
-          <img
-            src="./assets/img/biryani5.png"
-            alt="biryani5 Image Is Missing"
-          />
+          <div class="home-content">
+            <h1 class="capitalize text-5xl sm:text-6xl lg:text-8xl font-bold">
+              welcome to the
+              <span
+                class="bg-gradient-to-r from-primary to-secondary bg-clip-text text-transparent"
+                >foodie</span
+              >
+              zone
+            </h1>
+            <p class="my-2">
+              Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptas
+              sint ex quod quos neque reprehenderit nihil suscipit iure vero
+              deserunt.
+            </p>
+            <button
+              class="py-1 px-2 bg-gradient-to-r from-primary to-secondary rounded-full text-white capitalize font-medium transition-all duration-300 hover:scale-110 cursor-pointer"
+            >
+              order now
+            </button>
+          </div>
         </div>
       </section>
       <!-- End Of Home Section MarkUp -->
 
       <!-- Start Of Services Section MarkUp -->
-      <section id="services">
-        <div class="section-header text-center">
-          <span>our services</span>
-          <h2>services</h2>
+      <section id="services" class="py-15">
+        <div class="section-header text-center capitalize max-w-150 mx-auto">
+          <span class="text-sm text-primary">our services</span>
+          <h2 class="font-bold text-4xl my-2">services</h2>
           <p>
             Lorem ipsum, dolor sit amet consectetur adipisicing elit. Vero
             nesciunt explicabo a! Laborum delectus aliquam labore, earum rerum
             quam! Nulla?
           </p>
         </div>
-        <div class="container">
-          <div class="plate-card">
-            <div class="plate-image">
+        <div
+          class="cards-container py-20 px-5 md:px-10 lg:py-20 grid md:grid-cols-2 lg:grid-cols-3 items-center justify-center gap-10"
+        >
+          <div
+            class="plate-card text-center max-w-[280px] mx-auto p-5 shadow-xl/10 rounded-xl hover:bg-primary dark:bg-sub-dark transition-all duration-300 cursor-pointer group"
+          >
+            <div
+              class="plate-image transition-all duration-500 group-hover:scale-110 group-hover:rotate-10"
+            >
               <img
                 src="./assets/img/biryani2.png"
                 alt="Services Image Is Missing"
               />
             </div>
             <div class="plate-info">
-              <h2 class="">biryani</h2>
-              <p>
+              <h2 class="capitalize font-bold text-2xl">biryani</h2>
+              <p class="line-clamp-2 text-gray-500">
                 Lorem ipsum dolor sit amet ipsum dolor sit ametipsum dolor sit
                 amet ipsum dolor sit amet.
               </p>
             </div>
           </div>
-          <div class="plate-card">
-            <div class="plate-image">
+          <div
+            class="plate-card text-center max-w-[280px] mx-auto p-5 shadow-xl/10 rounded-xl hover:bg-primary dark:bg-sub-dark transition-all duration-300 cursor-pointer group"
+          >
+            <div
+              class="plate-image transition-all duration-500 group-hover:scale-110 group-hover:rotate-10"
+            >
               <img
                 src="./assets/img/biryani2.png"
                 alt="Services Image Is Missing"
               />
             </div>
             <div class="plate-info">
-              <h2 class="">chicken biryani</h2>
-              <p>
+              <h2 class="capitalize font-bold text-2xl">chicken biryani</h2>
+              <p class="line-clamp-2 text-gray-500">
                 Lorem ipsum dolor sit amet ipsum dolor sit ametipsum dolor sit
                 amet ipsum dolor sit amet.
               </p>
             </div>
           </div>
-          <div class="plate-card">
-            <div class="plate-image">
+          <div
+            class="plate-card text-center max-w-[280px] mx-auto p-5 shadow-xl/10 rounded-xl hover:bg-primary dark:bg-sub-dark transition-all duration-300 cursor-pointer group"
+          >
+            <div
+              class="plate-image transition-all duration-500 group-hover:scale-110 group-hover:rotate-10"
+            >
               <img
                 src="./assets/img/biryani2.png"
                 alt="Services Image Is Missing"
               />
             </div>
             <div class="plate-info">
-              <h2 class="">beef biryani</h2>
-              <p>
+              <h2 class="capitalize font-bold text-2xl">beef biryani</h2>
+              <p class="line-clamp-2 text-gray-500">
                 Lorem ipsum dolor sit amet ipsum dolor sit ametipsum dolor sit
                 amet ipsum dolor sit amet.
               </p>
@@ -235,60 +364,83 @@
       <!-- End Of Services Section MarkUp -->
 
       <!-- Start Of details Section MarkUp -->
-      <section id="details">
-        <div class="container">
-          <div class="plate-img">
+      <section id="details" class="py-15">
+        <div
+          class="container mx-auto px-5 grid grid-cols-1 md:grid-cols-2 gap-5 items-center"
+        >
+          <div class="plate-img animate-spin">
             <img
               src="./assets/img/biryani5.png"
               alt="biryani5 Image Is Missing"
             />
           </div>
           <div class="details-content">
-            <h2 class="">chickenbiryani</h2>
-            <p>
+            <h2 class="capitalize font-bold text-4xl">chicken biryani</h2>
+            <p class="my-3 text-gray-500">
               Lorem ipsum, dolor sit amet consectetur adipisicing elit. Eaque
               reiciendis inventore iste ratione ex alias quis magni at optio
             </p>
-            <p>
+            <p class="my-3 text-gray-500">
               Lorem ipsum dolor sit amet consectetur adipisicing elit. Beatae ab
               sed, exercitationem minima aliquid eligendi distinctio? Fugit
               repudiandae numquam hic quo recusandae. Excepturi totam ad nam
               velit quasi quidem aspernatur.
             </p>
-            <div class="icon-container">
-              <div class="icon">
-                <i class="fa-solid fa-lock"></i>
+            <div class="icon-container mb-5 flex items-center gap-3">
+              <div
+                class="icon bg-[#ede9fe] dark:bg-[#a78bfa] size-15 rounded-full flex items-center justify-center"
+              >
+                <i class="fa-solid fa-lock fa-xl"></i>
               </div>
-              <div class="icon">
-                <i class="fa-solid fa-burger"></i>
+              <div
+                class="icon bg-[#ffedd5] dark:bg-[#fb923c] size-15 rounded-full flex items-center justify-center"
+              >
+                <i class="fa-solid fa-burger fa-xl"></i>
               </div>
-              <div class="icon">
-                <i class="fa-solid fa-truck-fast"></i>
+              <div
+                class="icon bg-[#dcfce7] dark:bg-[#4ade80] size-15 rounded-full flex items-center justify-center"
+              >
+                <i class="fa-solid fa-truck-fast fa-xl"></i>
               </div>
             </div>
-            <button>order now</button>
+            <button
+              class="py-1 px-2 bg-gradient-to-r from-primary to-secondary rounded-full text-white capitalize font-medium transition-all duration-300 hover:scale-110 cursor-pointer"
+            >
+              order now
+            </button>
           </div>
         </div>
       </section>
       <!-- End Of details Section MarkUp -->
 
       <!-- Start Of Availability Section MarkUp -->
-      <section id="availability">
-        <div class="container">
+      <section
+        id="availability"
+        class="bg-primary-light dark:bg-sub-dark py-15"
+      >
+        <div
+          class="container mx-auto px-5 grid grid-cols-1 md:grid-cols-2 gap-5 items-center text-center md:text-start"
+        >
           <div class="availability-content">
-            <h2 class="">foodie is available for android and IOS</h2>
-            <div class="stores">
+            <h2
+              class="capitalize mb-5 font-semibold text-4xl text-[#374151] dark:text-white"
+            >
+              foodie is available for android and IOS
+            </h2>
+            <div class="stores flex md:flex-wrap">
               <img
                 src="./assets/img/play_store.png"
                 alt="play store Image Is Missing"
+                class="w-50 transition-all duration-300 hover:scale-110 cursor-pointer"
               />
               <img
                 src="./assets/img/app_store.png"
                 alt="app store Image Is Missing"
+                class="w-50 transition-all duration-300 hover:scale-110 cursor-pointer"
               />
             </div>
           </div>
-          <div class="availabilty-img">
+          <div class="availabilty-img mx-auto">
             <img
               src="./assets/img/mobile_bike.gif"
               alt="mobile bike Image Is Missing"
@@ -299,35 +451,33 @@
       <!-- End Of Availability Section MarkUp -->
 
       <!-- Start Of Testimonial Section MarkUp -->
-      <section id="testimonial">
-        <div class="section-header text-center">
-          <span>testimonial</span>
-          <h2>testimonial</h2>
-          <p>
-            Lorem ipsum, dolor sit amet consectetur adipisicing elit. Vero
-            nesciunt explicabo a! Laborum delectus aliquam labore, earum rerum
-            quam! Nulla?
-          </p>
+      <section id="testimonial" class="py-15">
+        <div class="section-header text-center capitalize max-w-150 mx-auto">
+          <span class="text-sm text-primary lg:text-2xl">testimonial</span>
+          <h2 class="font-bold text-4xl my-2">what our customers say</h2>
         </div>
-        <div class="container">
+        <div class="container mx-auto px-5 py-15">
           <div class="swiper">
-            <div class="swiper-wrapper">
-              <div class="swiper-slide">
-                <div class="test-img">
+            <div class="swiper-wrapper mb-10">
+              <div
+                class="swiper-slide text-center bg-[#fff9e5] dark:bg-sub-dark p-5 rounded-xl relative cursor-pointer"
+              >
+                <div
+                  class="test-img size-25 mx-auto mb-5 rounded-full overflow-hidden"
+                >
                   <img
                     src="./assets/img/avatar1.jpg"
                     alt="avatar1 Image Is Missing"
                   />
                 </div>
                 <div class="test-content">
-                  <h2 class="">john doe</h2>
-                  <p>
+                  <p class="text-gray-500">
                     Lorem ipsum dolor sit amet consectetur adipisicing elit.
                     Eaque reiciendis inventore iste ratione ex alias quis magni
                     at optio
                   </p>
-                  <h3 class="customer-name">samuel</h3>
-                  <div class="rating">
+                  <h2 class="capitalize font-bold text-2xl my-3">john doe</h2>
+                  <div class="rating text-secondary">
                     <i class="fa-solid fa-star"></i>
                     <i class="fa-solid fa-star"></i>
                     <i class="fa-solid fa-star"></i>
@@ -335,66 +485,85 @@
                     <i class="fa-solid fa-star-half-stroke"></i>
                   </div>
                 </div>
-                <div class="quote-icon">
-                  <i class="fa-solid fa-quote-right"></i>
+                <div
+                  class="quote-icon text-gray-500/30 absolute top-1/2 right-0 -translate-y-full"
+                >
+                  <i class="fa-solid fa-quote-right fa-5x"></i>
                 </div>
               </div>
-              <div class="swiper-slide">
-                <div class="testimonial-img">
+              <div
+                class="swiper-slide text-center bg-[#fff9e5] dark:bg-sub-dark p-5 rounded-xl relative cursor-pointer"
+              >
+                <div
+                  class="testimonial-img size-25 mx-auto mb-5 rounded-full overflow-hidden"
+                >
                   <img
                     src="./assets/img/avatar2.jpg"
                     alt="avatar2 Image Is Missing"
                   />
                 </div>
                 <div class="testimonial-content">
-                  <h2 class="">john doe</h2>
-                  <p>
+                  <p class="text-gray-500">
                     Lorem ipsum dolor sit amet consectetur adipisicing elit.
                     Eaque reiciendis inventore iste ratione ex alias quis magni
                     at optio
                   </p>
-                  <h3 class="customer-name">samuel</h3>
-                  <div class="rating">
+                  <h2 class="capitalize font-bold text-2xl my-3">samuel</h2>
+                  <div class="rating text-secondary">
                     <i class="fa-solid fa-star"></i>
                     <i class="fa-solid fa-star"></i>
                     <i class="fa-solid fa-star"></i>
                     <i class="fa-solid fa-star"></i>
                     <i class="fa-regular fa-star"></i>
                   </div>
+                  <div
+                    class="quote-icon text-gray-500/30 absolute top-1/2 right-0 -translate-y-full"
+                  >
+                    <i class="fa-solid fa-quote-right fa-5x"></i>
+                  </div>
                 </div>
               </div>
-              <div class="swiper-slide">
-                <div class="testimonial-img">
+              <div
+                class="swiper-slide text-center bg-[#fff9e5] dark:bg-sub-dark p-5 rounded-xl relative cursor-pointer"
+              >
+                <div
+                  class="testimonial-img size-25 mx-auto mb-5 rounded-full overflow-hidden"
+                >
                   <img
                     src="./assets/img/avatar3.jpg"
                     alt="avatar3 Image Is Missing"
                   />
                 </div>
                 <div class="testimonial-content">
-                  <h2 class="">smith</h2>
-                  <p>
+                  <p class="text-gray-500">
                     Lorem ipsum dolor sit amet consectetur adipisicing elit.
                     Eaque reiciendis inventore iste ratione ex alias quis magni
                     at optio
                   </p>
-                  <h3 class="customer-name">samuel</h3>
-                  <div class="rating">
+                  <h2 class="capitalize font-bold text-2xl my-3">smith</h2>
+                  <div class="rating text-secondary">
                     <i class="fa-solid fa-star"></i>
                     <i class="fa-solid fa-star"></i>
                     <i class="fa-solid fa-star"></i>
                     <i class="fa-solid fa-star-half-stroke"></i>
                     <i class="fa-regular fa-star"></i>
                   </div>
+                  <div
+                    class="quote-icon text-gray-500/30 absolute top-1/2 right-0 -translate-y-full"
+                  >
+                    <i class="fa-solid fa-quote-right fa-5x"></i>
+                  </div>
                 </div>
               </div>
             </div>
+            <div class="swiper-pagination"></div>
           </div>
         </div>
       </section>
       <!-- End Of Testimonial Section MarkUp -->
 
       <!-- Start Of Footer Markup -->
-      <footer class="py-12 bg-light-bg dark:bg-dark-bg">
+      <footer class="py-12 bg-primary-light dark:bg-secondary-dark">
         <div
           class="container mx-auto px-4 grid md:grid-cols-2 lg:grid-cols-4 gap-6"
         >
@@ -487,10 +656,26 @@
           </div>
           <div>
             <div class="social text-3xl">
-              <i class="fa-brands fa-facebook"></i>
-              <i class="fa-brands fa-instagram"></i>
-              <i class="fa-brands fa-twitter"></i>
-              <i class="fa-brands fa-youtube"></i>
+              <a href="#"
+                ><i
+                  class="fa-brands fa-facebook hover:scale-125 hover:text-secondary transition-all duration-300 cursor-pointer"
+                ></i
+              ></a>
+              <a href="#"
+                ><i
+                  class="fa-brands fa-instagram hover:scale-125 hover:text-secondary transition-all duration-300 cursor-pointer"
+                ></i
+              ></a>
+              <a href="#"
+                ><i
+                  class="fa-brands fa-twitter hover:scale-125 hover:text-secondary transition-all duration-300 cursor-pointer"
+                ></i
+              ></a>
+              <a href="#"
+                ><i
+                  class="fa-brands fa-youtube hover:scale-125 hover:text-secondary transition-all duration-300 cursor-pointer"
+                ></i
+              ></a>
             </div>
             <div class="address my-5">
               <i class="fa-solid fa-location-arrow me-2"></i>
@@ -510,14 +695,12 @@
       <!-- End Of Footer Markup -->
 
       <!-- Start Of Copyright Markup -->
-      <section class="copyright bg-light-bg dark:bg-dark-bg">
-        <div
-          class="container mx-auto px-4 py-4 border-t border-stone-300 dark:border-stone-700"
-        >
-          <p class="text-center capitalize">
-            &copy; copyright 2026 All rights || made with ❤️ by AbdallahMoMen
-          </p>
-        </div>
+      <section
+        class="copyright py-4 bg-primary-light dark:bg-secondary-dark border-t-2 border-stone-300 dark:border-stone-700"
+      >
+        <p class="text-center capitalize">
+          &copy; copyright 2026 All rights || made with ❤️ by AbdallahMoMen
+        </p>
       </section>
 
       <!-- End Of Copyright Markup -->
